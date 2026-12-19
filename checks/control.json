@@ -1,0 +1,47 @@
+{
+  "database": "pm11_v13",
+  "restore_database": "pm11_restore_v13",
+  "rows": {
+    "product": {
+      "expected": 5,
+      "actual": 5
+    },
+    "size": {
+      "expected": 2,
+      "actual": 2
+    },
+    "stock_item": {
+      "expected": 10,
+      "actual": 10
+    },
+    "customer": {
+      "expected": 2,
+      "actual": 2
+    },
+    "sales_order": {
+      "expected": 1,
+      "actual": 1
+    },
+    "order_line": {
+      "expected": 1,
+      "actual": 1
+    }
+  },
+  "available_sum": {
+    "expected": 19,
+    "actual": 19
+  },
+  "historical_order_total": {
+    "expected": "113.00",
+    "actual": "113.00"
+  },
+  "rejected_source_rows": {
+    "accepted_import": 0,
+    "test_before_fix": 2
+  },
+  "decisions": {
+    "stock.csv:3": "Restored size 37",
+    "orders.csv:2": "Restored quantity 1"
+  },
+  "order_grouping": "1 CSV line produced 1 order and 1 order line."
+}

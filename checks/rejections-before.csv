@@ -1,0 +1,3 @@
+source_file,source_row,issue_code,reason,disposition,old_value,new_value
+orders.csv,2,ORDER_QUANTITY,Quantity must be a positive integer,rejected,0,NULL
+stock.csv,3,STOCK_LINK,Product or size not found,rejected,Туфли танцевальные / Учебная фабрика / NO_SUCH_SIZE,NULL
